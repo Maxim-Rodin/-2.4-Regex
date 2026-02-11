@@ -1,0 +1,24 @@
+﻿<Window x:Class="лаба_2._4_Regex.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:лаба_2._4_Regex"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button x:Name="startBtn" Content="Начать" HorizontalAlignment="Center" Margin="0,294,0,0" VerticalAlignment="Top" Height="58" Width="128" RenderTransformOrigin="0.5,0.5" Click="startBtn_Click">
+            <Button.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="0.14"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Button.RenderTransform>
+        </Button>
+        <ListBox x:Name="listbox1" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="10,10,10,172"/>
+        <Label x:Name="lable1" Content="Label" HorizontalAlignment="Left" Margin="41,267,0,0" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>

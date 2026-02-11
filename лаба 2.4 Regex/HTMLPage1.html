@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Автомобили для продажи</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .car {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 5px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .year {
+            color: #666;
+        }
+
+        .mileage {
+            color: #333;
+        }
+
+        .phone {
+            color: blue;
+        }
+
+        .vip {
+            background-color: #fffacd;
+        }
+    </style>
+</head>
+<body>
+    <h1>Продажа автомобилей с пробегом</h1>
+
+    <div class="car">
+        <h2>Toyota Camry 2020</h2>
+        <p class="price">Цена: $18,500</p>
+        <p class="year">Год выпуска: 2020</p>
+        <p class="mileage">Пробег: 45,000 км</p>
+        <p class="phone">Телефон: +7 (999) 123-45-67</p>
+        <p>VIN: JTDBT123456789012</p>
+        <p>Цвет: черный</p>
+    </div>
+
+    <div class="car vip">
+        <h2>BMW X5 2019</h2>
+        <p class="price">Цена: €35,000</p>
+        <p class="year">Год: 2019</p>
+        <p class="mileage">Пробег: 60,500 миль</p>
+        <p class="phone">Тел.: 8-800-555-35-35</p>
+        <p>VIN: WBX123456789ABCDEF</p>
+        <p>Цвет: белый</p>
+    </div>
+
+    <div class="car">
+        <h2>Honda Civic 2021</h2>
+        <p class="price">Цена: $15,999.99</p>
+        <p class="year">Год выпуска: 2021</p>
+        <p class="mileage">Пробег: 25,300 км</p>
+        <p class="phone">Контакты: (495) 123-45-67</p>
+        <p>VIN: 2HGABCD123456789</p>
+        <p>Цвет: серебристый</p>
+    </div>
+
+    <div class="car">
+        <h2>Mercedes-Benz E-Class 2018</h2>
+        <p class="price">Цена: ₽2500000</p>
+        <p class="year">Год: 2018</p>
+        <p class="mileage">Пробег: 75,000 км</p>
+        <p class="phone">Телефон: +375 29 123-45-67</p>
+        <p>VIN: WDDZF123456789012</p>
+        <p>Цвет: синий</p>
+    </div>
+
+    <div class="car">
+        <h2>Audi A4 2017</h2>
+        <p class="price">Цена: 1200000 руб.</p>
+        <p class="year">Год выпуска: 2017</p>
+        <p class="mileage">Пробег: 90,000 км</p>
+        <p class="phone">Тел: 8(912)345-67-89</p>
+        <p>VIN: WAUDG123456789012</p>
+        <p data-discount="15%">Скидка: 15%</p>
+    </div>
+
+    <div class="car vip">
+        <h2>Ford Mustang 2022</h2>
+        <p class="price">Цена: $42,500.00</p>
+        <p class="year">Год: 2022</p>
+        <p class="mileage">Пробег: 10,000 км</p>
+        <p class="phone">Phone: +44 7911 123456</p>
+        <p>VIN: 1FA6P8CF123456789</p>
+        <p>Цвет: красный</p>
+    </div>
+
+    <div class="car">
+        <h2>Hyundai Solaris 2019</h2>
+        <p class="price">Цена: 850000 рублей</p>
+        <p class="year">Год выпуска: 2019</p>
+        <p class="mileage">Пробег: 55,500 км</p>
+        <p class="phone">Моб.: 8-911-222-33-44</p>
+        <p>VIN: Z94CB123456789012</p>
+        <p>Цвет: серый</p>
+    </div>
+
+    <div class="car">
+        <h2>Kia Rio 2020</h2>
+        <p class="price">Цена: 900000 руб</p>
+        <p class="year">Год: 2020</p>
+        <p class="mileage">Пробег: 40,000 км</p>
+        <p class="phone">+7(495)999-88-77</p>
+        <p>VIN: KNAFW123456789012</p>
+        <p data-special="hot">Горячее предложение!</p>
+    </div>
+
+    <div class="car">
+        <h2>Volkswagen Tiguan 2021</h2>
+        <p class="price">Цена: $22,300</p>
+        <p class="year">Год выпуска: 2021</p>
+        <p class="mileage">Пробег: 30,250 км</p>
+        <p class="phone">Тел.: 8-800-2000-600</p>
+        <p>VIN: WVGBV123456789012</p>
+        <p>Цвет: зеленый</p>
+    </div>
+
+    <div class="car vip">
+        <h2>Lexus RX 350 2018</h2>
+        <p class="price">Цена: 950,000</p>
+        <p class="year">Год: 2018</p>
+        <p class="mileage">Пробег: 70,000 км</p>
+        <p class="phone">Телефон: 0631234567</p>
+        <p>VIN: 2T2ZZ123456789012</p>
+        <p>Цвет: бежевый</p>
+    </div>
+
+    <table id="additional-info">
+        <tr>
+            <td>Всего автомобилей: 10</td>
+            <td>Средняя цена: $24,000</td>
+            <td>Обновлено: 2024-01-15</td>
+        </tr>
+    </table>
+
+    <div class="contacts">
+        <h3>Контакты автосалона:</h3>
+        <p>Адрес: г. Москва, ул. Автомобильная, д. 1</p>
+        <p>Email: info@carsale.ru</p>
+        <p>Сайт: www.carsale.ru</p>
+        <p>Режим работы: Пн-Пт 9:00-20:00, Сб 10:00-18:00</p>
+    </div>
+
+    <script type="application/json">
+        {
+            "site": "Car Sale",
+            "version": "1.0",
+            "carsCount": 10,
+            "currency": ["USD", "EUR", "RUB", "UAH"]
+        }
+    </script>
+</body>
+</html>
